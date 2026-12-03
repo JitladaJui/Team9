@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Prompt', sans-serif;
+        }
+
+        body {
+            background: #f9f9f9;
+            color: #444;
+        }
+
+        .navbar {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: flex-end;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #444;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        .navbar a:hover {
+            color: #d77b91;
+        }
+
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+            background: #fce8ed;
+        }
+
+        .header h1 {
+            color: #bd637e;
+            font-size: 32px;
+        }
+
+        .header p {
+            margin-top: 10px;
+            color: #777;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 45px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 25px;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #bd637e;
+            font-size: 21px;
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            margin-bottom: 22px;
+            line-height: 1.8;
+        }
+
+        .info-item strong {
+            color: #555;
+            font-weight: 500;
+        }
+
+        .info-item p {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #d77b91;
+        }
+
+        .contact-form textarea {
+            height: 130px;
+            resize: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #d77b91;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #bd637e;
+        }
+
+        .footer {
+            background: white;
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .navbar {
+                justify-content: center;
+            }
+
+            .navbar a {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div>
+            <a href="index.php">หน้าแรก</a>
+            <a href="product.php">สินค้า</a>
+            <a href="contact.php">ติดต่อเรา</a>
+        </div>
+    </nav>
+
+    <section class="header">
+        <h1>ติดต่อเรา</h1>
+        <p>หากมีข้อสงสัยหรือต้องการสอบถามข้อมูล สามารถติดต่อเราได้ที่นี่</p>
+    </section>
+
+    <div class="container">
+
+        <div class="contact-info">
+            <h2>ข้อมูลการติดต่อ</h2>
+
+            <div class="info-item">
+                <strong>📍 ที่อยู่</strong>
+                <p>จังหวัดสิงห์บุรี</p>
+            </div>
+
+            <div class="info-item">
+                <strong>📞 เบอร์โทรศัพท์</strong>
+                <p>099-999-9999</p>
+            </div>
+
+            <div class="info-item">
+                <strong>✉️ อีเมล</strong>
+                <p>@gmail.com</p>
+            </div>
+
+            <div class="info-item">
+                <strong>🕒 เวลาทำการ</strong>
+                <p>ทุกวัน เวลา 08.00 - 20.00 น.</p>
+            </div>
+
+            <div class="info-item">
+                <strong>💬 Facebook</strong>
+                <p>ติดต่อผ่าน Facebook</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>ส่งข้อความถึงเรา</h2>
+
+            <form action="" method="POST">
+
+                <input type="text" name="name"
+                    placeholder="ชื่อ-นามสกุล" required>
+
+                <input type="email" name="email"
+                    placeholder="อีเมลของคุณ" required>
+
+                <input type="text" name="subject"
+                    placeholder="หัวข้อเรื่อง" required>
+
+                <textarea name="message"
+                    placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..."
+                    required></textarea>
+
+                <button type="submit" name="send" class="btn">
+                    ส่งข้อความ
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
