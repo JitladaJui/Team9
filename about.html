@@ -1,37 +1,260 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <title>เกี่ยวกับเรา - เว็บไซต์ของฉัน</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกี่ยวกับเรา</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Prompt', sans-serif;
+        }
+
+        body {
+            background: #fff8fa;
+            color: #444;
+        }
+
+        nav {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: flex-end;
+            box-shadow: 0 2px 10px #00000010;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover, nav a.active {
+            color: #d77b91;
+        }
+
+        .header {
+            text-align: center;
+            padding: 55px 20px;
+            background: #fce5eb;
+        }
+
+        .header h1 {
+            color: #bd637e;
+            font-size: 32px;
+        }
+
+        .header p {
+            color: #777;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .about-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #0000000d;
+            text-align: center;
+        }
+
+        .about-box h2 {
+            color: #bd637e;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .about-box p {
+            color: #777;
+            font-size: 15px;
+            line-height: 2;
+        }
+
+        .topic {
+            color: #bd637e;
+            text-align: center;
+            margin: 40px 0 25px;
+            font-size: 23px;
+        }
+
+        .about-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .about-card {
+            background: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #0000000d;
+        }
+
+        .about-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .about-card h3 {
+            color: #bd637e;
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .about-card p {
+            color: #888;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .bottom-box {
+            background: #fce5eb;
+            text-align: center;
+            padding: 35px;
+            margin-top: 40px;
+            border-radius: 15px;
+        }
+
+        .bottom-box h2 {
+            color: #bd637e;
+            margin-bottom: 12px;
+        }
+
+        .bottom-box p {
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #d77b91;
+            color: white;
+            text-decoration: none;
+            padding: 11px 30px;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            background: #bd637e;
+        }
+
+        footer {
+            text-align: center;
+            background: white;
+            padding: 22px;
+            color: #888;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px) {
+            .about-list {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            nav a {
+                margin: 5px 10px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <!-- เมนูด้านบน -->
     <nav>
-        <a href="index.html">หน้าแรก</a> |
-        <a href="about.html">เกี่ยวกับเรา</a> |
-        <a href="services.html">บริการของเรา</a> |
-        <a href="contact.html">ติดต่อเรา</a>
+        <div>
+            <a href="index.html">หน้าแรก</a>
+            <a href="about.html" class="active">เกี่ยวกับเรา</a>
+            <a href="service.html">บริการเรา</a>
+            <a href="contact.html">ติดต่อเรา</a>
+        </div>
     </nav>
 
-    <hr>
+    <section class="header">
+        <h1>เกี่ยวกับเรา 💗</h1>
+        <p>ทำความรู้จักกับเราและแนวทางการทำงานของเรา</p>
+    </section>
 
-    <br>
+    <div class="container">
 
-    <!-- หัวข้อเกี่ยวกับเรา -->
-    <h1>เกี่ยวกับเรา</h1>
+        <div class="about-box">
+            <h2>ยินดีต้อนรับสู่เว็บไซต์ของเรา</h2>
 
-    <!-- ข้อมูลเกี่ยวกับทีมงาน -->
-    <p>
-        เราเป็นทีมผู้พัฒนาเว็บไซต์ที่ชื่นชอบการเขียนโค้ดและการออกแบบ
-    </p>
+            <p>
+                เราเป็นทีมผู้พัฒนาเว็บไซต์ที่มีความสนใจ
+                ในด้านเทคโนโลยีและการออกแบบเว็บไซต์
+                มุ่งเน้นการสร้างผลงานที่มีความสวยงาม
+                ทันสมัย ใช้งานง่าย และตอบสนองความต้องการ
+                ของผู้ใช้งาน
+                พร้อมพัฒนาและเรียนรู้สิ่งใหม่ ๆ อยู่เสมอ
+            </p>
+        </div>
 
-    <!-- รายการบริการ -->
-    <ul>
-        <li>รับออกแบบเว็บไซต์</li>
-        <li>พัฒนาเว็บแอปพลิเคชัน</li>
-        <li>ให้คำปรึกษาด้านเทคโนโลยี</li>
-    </ul>
+        <h2 class="topic">สิ่งที่เรามุ่งมั่น</h2>
+
+        <div class="about-list">
+
+            <div class="about-card">
+                <div class="icon">🎯</div>
+                <h3>เป้าหมายของเรา</h3>
+                <p>
+                    สร้างเว็บไซต์ที่มีคุณภาพ
+                    และตอบโจทย์ความต้องการ
+                    ของผู้ใช้งาน
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon">💡</div>
+                <h3>ความคิดสร้างสรรค์</h3>
+                <p>
+                    ออกแบบและพัฒนาสิ่งใหม่ ๆ
+                    เพื่อให้เว็บไซต์มีความน่าสนใจ
+                    และทันสมัย
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon">🤝</div>
+                <h3>ความใส่ใจ</h3>
+                <p>
+                    ให้ความสำคัญกับรายละเอียด
+                    และประสบการณ์การใช้งาน
+                    ของผู้ใช้งานทุกคน
+                </p>
+            </div>
+
+        </div>
+
+        <div class="bottom-box">
+            <h2>ขอบคุณที่เข้ามาเยี่ยมชมเว็บไซต์ของเรา</h2>
+            <p>หากมีข้อสงสัย สามารถติดต่อสอบถามเราได้</p>
+            <a href="contact.html" class="btn">ติดต่อเรา</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
